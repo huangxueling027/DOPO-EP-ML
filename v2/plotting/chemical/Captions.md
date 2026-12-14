@@ -1,0 +1,7 @@
+**Figure S15.** Overall research design. Literature curation, group-separated property prediction, model reliability assessment and exploratory virtual screening. The registered and screened sets have different admission scopes. The D-AZ example illustrates structural lineage ahead of dual-flux Pareto screening and a separate synthetic feasibility review.
+
+**Figure S28.** Proposed routes and evidence boundaries. Proposed synthetic routes to three graph-specific targets. Arrows summarize hypothesized bond construction based on M10 literature precedent. Source data identify the candidate-specific disconnections, stereo and purity questions and availability gaps. Reaction conditions, yields, commercial availability and direct synthesis have not been established. Each left-hand structure is one representative input. Dashed arrows omit additional reagents and unresolved intermediate structures.
+
+**Figure S29.** Representative new structures and design lineage. Registered D-AZ parent and three canonical V6 design derivatives. Panels show structural lineage and the proposed edit class. The graphs do not specify a direct synthetic conversion or a measured property.
+
+**TOC.** DOPO/epoxy structure–formulation modeling and Pareto screening of 248 screened structures from 463 registrations. D-AZ and V6M09A-0010 illustrate an edit. The derivative is a design example outside the shared Top 10.

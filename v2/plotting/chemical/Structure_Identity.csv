@@ -1,0 +1,9 @@
+﻿ID,Role,Canonical_SMILES,Formula,MOL_SHA256,Graph
+CAND_R2_067,Registered design,CN(c1cccc(Oc2ccc(C#N)c(C#N)c2)c1)C(c1ccc(C(Nc2cccc(Oc3ccc(C#N)c(C#N)c3)c2)P2(=O)Oc3ccccc3-c3ccccc32)cc1)P1(=O)Oc2ccccc2-c2ccccc21,C61H40N6O6P2,419f3f648e86f543898cac66e009f98b4fe242e307a646d4071da82fd3d47697,MATCH
+CAND_R2_261,Registered design,O=P(Oc1ccccc1)(Oc1ccccc1)OC(c1ccc(C(OP(=O)(Oc2ccccc2)Oc2ccc(O)cc2)P2(=O)Oc3ccccc3-c3ccccc32)cc1)P1(=O)Oc2ccccc2-c2ccccc21,C56H42O13P4,6b5ffe98135399ea6505cbfa904aba1d2c6efa7ac1e60267fc358beb913dd1e5,MATCH
+V6M09A-0010,Registered design,O=P1(Sc2nccs2)Oc2ccccc2-c2ccccc21,C15H10NO2PS2,e7da25bc3a070fcaf9e4f1fc88958c483881c229db13b7cd58767ae7b50679a8,MATCH
+V6M09A-0024,Registered design,Cc1csc(NP2(=O)Oc3ccccc3-c3ccccc32)n1,C16H13N2O2PS,62237d6af29f41d6d9a227d5484e6f348fe7714b30e2b5b95ad3e4eb995b2c0f,MATCH
+V6M09A-0026,Registered design,O=P1(Nc2ncc(F)s2)Oc2ccccc2-c2ccccc21,C15H10FN2O2PS,3020bf48d42a3330d2abe3074ae2bfbf2ca26fa327bb3136fe5dd9c97a2619dd,MATCH
+D-AZ,Parent,O=P1(Nc2nccs2)Oc2ccccc2-c2ccccc21,C15H11N2O2PS,79cf38897e3178578c2d1d7a351491b0fb6560939433ca2112ba61c9625d8553,MATCH
+Terephthalaldehyde,Illustrative input,O=Cc1ccc(C=O)cc1,C8H6O2,ed183dc01d101aebabc2f93b2a0a182015df80bc1dce2c8a538db55129418437,MATCH
+Thiazole-2-thiol,Illustrative input,Sc1nccs1,C3H3NS2,1dd2768fdd88df31baacd93766993f3572b026bcd2e21ebcc79bc7be98d301a5,MATCH
