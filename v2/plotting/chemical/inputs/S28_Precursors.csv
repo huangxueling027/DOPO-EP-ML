@@ -1,0 +1,4 @@
+Target,Named_input,Illustrative_SMILES,Source
+CAND_R2_067,Terephthalaldehyde,O=Cc1ccc(C=O)cc1,"DOPO, terephthalaldehyde, one ordinary 3-(3-aminophenoxy)phthalonitrile arm and the differentiated arm below."
+CAND_R2_261,Terephthalaldehyde,O=Cc1ccc(C=O)cc1,"Terephthalaldehyde and DOPO for the bis(carbinol) core, diphenyl chlorophosphate and a ring-specific mono-substituted aryl phenyl chlorophosphate."
+V6M09A-0010,Thiazole-2-thiol,Sc1nccs1,"DOPO, an activated DOPO P(V) derivative and thiazole-2-thiol/thione."

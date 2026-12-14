@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite DOPO-EP-ML v2.0.0 and the companion Mendeley Data Version 2 dataset separately."
+title: "DOPO-EP-ML"
+type: software
+authors:
+  - family-names: "Huang"
+    given-names: "Xueling"
+version: "2.0.0"
+repository-code: "https://github.com/huangxueling027/DOPO-EP-ML"
+license: MIT

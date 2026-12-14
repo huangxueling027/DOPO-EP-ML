@@ -1,0 +1,1 @@
+LICENSE is copied byte for byte from the upstream main branch. The MIT software license does not grant rights to datasets, publisher materials, external libraries or fonts.

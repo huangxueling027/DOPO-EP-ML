@@ -1,5 +1,23 @@
 # DOPO-EP-ML
 
+## Version 2.0.0
+
+Start with the [v2 workflow](v2/README.md), [data guide](v2/DATA_DOWNLOAD_GUIDE.md) and [reproduction boundaries](v2/REPRODUCIBILITY.md). The planned release pairs DOPO-EP-ML v2.0.0 with Mendeley Data Version 2 (dataset 6wxr5hsd48). The [Version 2 DOI](https://doi.org/10.17632/6wxr5hsd48.2) is reserved. Public availability depends on publication of the dataset.
+
+The revised study covers 599 records, 121 Group-B clusters, 12 endpoints and 4,186 held-out predictions. The v2 tools check archived results and grouped memberships and regenerate selected plots from frozen values. See the [chemical graphics entry](v2/plotting/chemical/rebuild_chemical_figures.py) for Figures S15, S28, S29 and the TOC graphic.
+
+After obtaining Version 2, extract the data archive into a separate directory. From the repository root, with the [v2 dependencies](v2/requirements.txt) installed, run:
+
+~~~sh
+python -B v2/verify.py /path/to/extracted-version-2-data
+~~~
+
+Full training and deployment require additional archive dependencies and trusted fitted components outside the public package. The [software citation](v2/CITATION.cff) credits Xueling Huang. The [MIT license](LICENSE) applies to software. CC BY 4.0 applies only to dataset material the contributors are authorized to license.
+
+## Archived v1 workflow
+
+The original instructions below, including root-level run.py, data, results and citation metadata, describe the [v1.0.2 release](https://github.com/huangxueling027/DOPO-EP-ML/releases/tag/v1.0.2). Use the v2 instructions above for the revised study.
+
 Reproducible machine-learning workflow for **DOPO-derived flame-retardant epoxy systems**, covering literature-derived data standardization, structure–formulation modeling, grouped nested validation, model interpretation, applicability-domain analysis, independent literature-based external validation, and multi-objective virtual screening.
 
 ## Study data

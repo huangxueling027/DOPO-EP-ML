@@ -1,0 +1,15 @@
+numpy==2.0.1
+scipy==1.13.1
+pandas==2.3.3
+scikit-learn==1.6.1
+rdkit==2024.3.6
+matplotlib==3.9.2
+Pillow==11.1.0
+pypdfium2==5.7.1
+openpyxl==3.1.5
+xgboost==3.2.0
+lightgbm==4.6.0
+catboost==1.2.8
+shap==0.50.0
+joblib==1.5.3
+threadpoolctl==3.5.0
