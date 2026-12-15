@@ -1,8 +1,16 @@
 # DOPO-EP-ML
 
-## Version 2.0.0
+## V2 · Revised study
 
-Start with the [v2 workflow](v2/README.md), [data guide](v2/DATA_DOWNLOAD_GUIDE.md) and [reproduction boundaries](v2/REPRODUCIBILITY.md). The planned release pairs DOPO-EP-ML v2.0.0 with Mendeley Data Version 2 (dataset 6wxr5hsd48). The [Version 2 DOI](https://doi.org/10.17632/6wxr5hsd48.2) is reserved. Public availability depends on publication of the dataset.
+**Machine Learning-Guided Structure-Formulation-Property Modeling and Virtual Screening of Flame-Retardant Epoxies Based on 9,10-Dihydro-9-oxa-10-phosphaphenanthrene-10-oxide Derivatives**
+
+The revised manuscript was submitted to ACS Applied Polymer Materials. The research data and companion code are public.
+
+- [Mendeley Data, Version 2](https://doi.org/10.17632/6wxr5hsd48.2) · DOI 10.17632/6wxr5hsd48.2
+- [GitHub Release v2.0.0](https://github.com/huangxueling027/DOPO-EP-ML/releases/tag/v2.0.0) · Download the attached DOPO_EP_ML_Code_v2.0.0.zip for the standalone V2 package.
+- [V2 code directory](v2/) · [Workflow](v2/README.md) · [Reproduction boundaries](v2/REPRODUCIBILITY.md)
+
+The archived V2 files retain the DOI reservation wording from before publication. Use the public links above for the released versions.
 
 The revised study covers 599 records, 121 Group-B clusters, 12 endpoints and 4,186 held-out predictions. The v2 tools check archived results and grouped memberships and regenerate selected plots from frozen values. See the [chemical graphics entry](v2/plotting/chemical/rebuild_chemical_figures.py) for Figures S15, S28, S29 and the TOC graphic.
 
@@ -14,7 +22,7 @@ python -B v2/verify.py /path/to/extracted-version-2-data
 
 Full training and deployment require additional archive dependencies and trusted fitted components outside the public package. The [software citation](v2/CITATION.cff) credits Xueling Huang. The [MIT license](LICENSE) applies to software. CC BY 4.0 applies only to dataset material the contributors are authorized to license.
 
-## Archived v1 workflow
+## V1 archive · Original submission
 
 The original instructions below, including root-level run.py, data, results and citation metadata, describe the [v1.0.2 release](https://github.com/huangxueling027/DOPO-EP-ML/releases/tag/v1.0.2). Use the v2 instructions above for the revised study.
 
